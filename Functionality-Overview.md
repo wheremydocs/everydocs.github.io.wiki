@@ -9,6 +9,7 @@
 * Contact with administration using special form or e-mail
 * View FAQ and user guide
 * View information about product an creator
+* View all news and comments regarding application
 ## Guest
 * Sign up - use e-mail/password, google, dropbox and other ways to register in the application
 * Log in - use e-mail/password, google, dropbox and other ways to authenticate in the application
@@ -30,9 +31,7 @@
   * postpone
   * remove
   * react
-* view news - just simple articles
-  * list
-  * comment
+* Add/edit comments to the news
 ## Premium User
 * All features that User has
 * Hide all ads
