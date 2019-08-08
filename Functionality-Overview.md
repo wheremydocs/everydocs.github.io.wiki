@@ -10,6 +10,7 @@
 * View FAQ and user guide
 * View information about product an creator
 * View all news and comments regarding application
+* View shared docs (limited time (?), limited user(s) (?))
 ## Guest
 * Sign up - use e-mail/password, google, dropbox and other ways to register in the application
 * Log in - use e-mail/password, google, dropbox and other ways to authenticate in the application
