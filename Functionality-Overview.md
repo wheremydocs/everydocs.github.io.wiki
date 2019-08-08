@@ -17,8 +17,8 @@
 ## User
 * Logout - remove all auth tokens
 * View documents list - list of all documents, sorted, grouped
-* Filter list - find sublist by some criterias
-* Fast edit document - fastly remove doc or change category or react on notification
+* Filter list - find list by some criteria (more or less complex)
+* Fast edit document - fastly remove doc or change category or react on notification right on the list
 * Mass select and edit - remove, move to category, add notification
 * View Document - Open document page and view photos and properties
 * Add/Edit Document
@@ -26,17 +26,19 @@
   * add/remove tags
   * manage actions
   * edit category
-  * edit other fields
+  * edit other fields (?)
 * view list of all notifications
   * postpone
   * remove
   * react
-* Add/edit comments to the news
+* Add/edit(only yours) comments to the news
+* Change profile info (photo, name, phone, 2fa, notification settings)
 ## Premium User
 * All features that User has
 * Hide all ads
 * Unlimited amount of documents
 * Support priority
+* push notifications
 ## Admin
 * Manage all users
   * block/unblock
@@ -50,4 +52,5 @@
 # Other
 1. App should be able to change premium politic in future with backward compatibility for all users that exists on that moment
 2. Ads should not be annoying
+3. For now all photos will be stored only as links to external cloud like google photo, dropbox, apple(?)...
 
