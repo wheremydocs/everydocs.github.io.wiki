@@ -5,7 +5,7 @@
 4. Admin - person that authenticated in app and can manage the app and analyze it usage
 
 # Use Cases
-## All
+## All Actors
 * Contact with administration using special form or e-mail
 * View FAQ and user guide
 * View information about product an creator
