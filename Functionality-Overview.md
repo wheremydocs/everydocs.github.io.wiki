@@ -12,8 +12,8 @@
 * View all news and comments regarding application
 * View shared docs (limited time (?), limited user(s) (?))
 ## Guest
-* `Sign up` - use e-mail/password, `google`, dropbox and other ways to register in the application
-* `Log in` - use e-mail/password, `google`, dropbox and other ways to authenticate in the application
+* `Sign up` - `use e-mail/password, google`, dropbox and other ways to register in the application
+* `Log in` - `use e-mail/password, google`, dropbox and other ways to authenticate in the application
 * `Reset password` - in case if guest forgot password
 ## User
 * `Logout `- remove all auth tokens
